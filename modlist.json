@@ -44,17 +44,6 @@
                                    ]
                      },
                      {
-                         "id":  "RebornModding/Audio_Guard",
-                         "version":  "1.0.0",
-                         "files":  [
-                                       {
-                                           "from":  "Mods/AudioGuard.dll",
-                                           "to":  "Mods/AudioGuard.dll",
-                                           "sha256":  "AFA007F7247E234DEDFB454CA75BD97FC73FB4A8746F8B087B002BA0A68463C3"
-                                       }
-                                   ]
-                     },
-                     {
                          "id":  "DazUki/LaundryApp",
                          "version":  "1.2.1",
                          "files":  [
