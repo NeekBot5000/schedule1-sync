@@ -1,0 +1,107 @@
+{
+    "packages":  [
+                     {
+                         "id":  "DooDesch/ActuallyWorkingEmployees",
+                         "version":  "1.6.0",
+                         "files":  [
+                                       {
+                                           "from":  "ActuallyWorkingEmployees.dll",
+                                           "to":  "Mods/ActuallyWorkingEmployees.dll",
+                                           "sha256":  "6E66D6CB6AE54B03A6C7B58B58DFFFABBD237197D931E600FE6704757DA34030"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "ifBars/S1API_Forked",
+                         "version":  "3.3.0",
+                         "files":  [
+                                       {
+                                           "from":  "Mods/S1API.Il2Cpp.MelonLoader.dll",
+                                           "to":  "Mods/S1API.Il2Cpp.MelonLoader.dll",
+                                           "sha256":  "18035B4916B6D6F1DDC1FD73C3F25485016DCFD10B0CCB71A481DEFE6E8D7E43"
+                                       },
+                                       {
+                                           "from":  "UserLibs/S1Interop.Runtime.dll",
+                                           "to":  "UserLibs/S1Interop.Runtime.dll",
+                                           "sha256":  "13B4B336B09BE3E1CE8D79233B0B9329F24D3B2E22B3279D01021D1BB8D46127"
+                                       },
+                                       {
+                                           "from":  "Plugins/S1APILoader.MelonLoader.dll",
+                                           "to":  "Plugins/S1APILoader.MelonLoader.dll",
+                                           "sha256":  "287115D102EFAD5A88C56FC2F903F855810B1D55B61601E2142AB9CAE480A8F4"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "DooDesch/Sideload",
+                         "version":  "1.38.5",
+                         "files":  [
+                                       {
+                                           "from":  "Sideload.dll",
+                                           "to":  "Mods/Sideload.dll",
+                                           "sha256":  "312F3AED0649F2B2F419B07259D5892B5FA66DD51DBF39F5E93A21B39423C0B0"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "RebornModding/Audio_Guard",
+                         "version":  "1.0.0",
+                         "files":  [
+                                       {
+                                           "from":  "Mods/AudioGuard.dll",
+                                           "to":  "Mods/AudioGuard.dll",
+                                           "sha256":  "AFA007F7247E234DEDFB454CA75BD97FC73FB4A8746F8B087B002BA0A68463C3"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "DazUki/LaundryApp",
+                         "version":  "1.2.1",
+                         "files":  [
+                                       {
+                                           "from":  "LaundryApp.dll",
+                                           "to":  "Mods/LaundryApp.dll",
+                                           "sha256":  "FCCBBBB15F7E97DF6282389C5DAD4E1C4290DF20973D1187A544FFA10843CF48"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "WoodStudios/Mod_Settings",
+                         "version":  "1.0.8",
+                         "files":  [
+                                       {
+                                           "from":  "Mods/WoodStudios.ModManager.dll",
+                                           "to":  "Mods/WoodStudios.ModManager.dll",
+                                           "sha256":  "9C7189DBF4A8DAD5921B74711E68EEDFEEDA1E5893FC4262A37629C43C261E6A"
+                                       },
+                                       {
+                                           "from":  "Mods/WoodStudios.ModManager.Look.dll",
+                                           "to":  "Mods/WoodStudios.ModManager.Look.dll",
+                                           "sha256":  "67EB323691F9F2F00ABF72C27487FAE4905349996A213B9248B6FDBDED6682AF"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "NeekBot5000/ModSync",
+                         "version":  "1.0.0",
+                         "files":  [
+                                       {
+                                           "to":  "Plugins/ModSync.dll",
+                                           "sha256":  "FF59292F1B26274B23B6A43B01EF0A11D5C9F427A2CDB805A9ED9A1B5614081D",
+                                           "url":  "https://raw.githubusercontent.com/NeekBot5000/schedule1-sync/main/ModSync.dll"
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "NeekBot5000/CoopResync",
+                         "version":  "1.0.0",
+                         "files":  [
+                                       {
+                                           "to":  "Mods/CoopResync.dll",
+                                           "sha256":  "ABEA2CEAE4F20DA81B2E01175C744A9AD57F67CEBB5833D2A988CB8B194590DE",
+                                           "url":  "https://raw.githubusercontent.com/NeekBot5000/schedule1-sync/main/CoopResync.dll"
+                                       }
+                                   ]
+                     }
+                 ]
+}
